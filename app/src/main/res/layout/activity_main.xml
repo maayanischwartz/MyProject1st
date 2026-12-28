@@ -5,15 +5,213 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="#1F1F1F"
     tools:context=".MainActivity">
 
     <TextView
+        android:id="@+id/textView_status4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
+        android:text="TextView"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintEnd_toEndOf="@+id/imageView_status4"
+        app:layout_constraintStart_toStartOf="@+id/imageView_status4"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_status4" />
+
+    <TextView
+        android:id="@+id/textView_movieName"
+        android:layout_width="159dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="The Hunger Games"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        android:textColor="#FFFFFF"
+        app:layout_constraintStart_toEndOf="@+id/imageView4"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_movie_poster" />
+
+    <ImageView
+        android:id="@+id/imageView_movie_poster"
+        android:layout_width="411dp"
+        android:layout_height="206dp"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/hunger_games_2012" />
+
+    <TextView
+        android:id="@+id/textView_movieTagline"
+        android:layout_width="227dp"
+        android:layout_height="27dp"
+        android:layout_marginTop="12dp"
+        android:text="&quot;May the odds be ever in your favor&quot;"
+        android:textAppearance="@style/TextAppearance.AppCompat.Small"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintStart_toStartOf="@+id/textView_movieName"
+        app:layout_constraintTop_toBottomOf="@+id/textView_movieName" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="113dp"
+        android:layout_height="153dp"
+        app:layout_constraintBottom_toBottomOf="@+id/imageView_movie_poster"
+        app:layout_constraintStart_toStartOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_movie_poster"
+        app:srcCompat="@drawable/images__1_" />
+
+    <ImageView
+        android:id="@+id/imageView_status1"
+        android:layout_width="68dp"
+        android:layout_height="66dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView_status2"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/imageView4"
+        app:srcCompat="@drawable/whatsapp_image_2026_12_27_at_17_06_03__3_" />
+
+    <TextView
+        android:id="@+id/textView_status1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="TextView"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintEnd_toEndOf="@+id/imageView_status1"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_status1" />
+
+    <TextView
+        android:id="@+id/textView_status2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="TextView"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintEnd_toEndOf="@+id/imageView_status2"
+        app:layout_constraintStart_toStartOf="@+id/imageView_status2"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_status2" />
+
+    <TextView
+        android:id="@+id/textView_status3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="TextView"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintEnd_toEndOf="@+id/imageView_status3"
+        app:layout_constraintStart_toStartOf="@+id/imageView_status3"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_status3" />
+
+    <ImageView
+        android:id="@+id/imageView_status4"
+        android:layout_width="75dp"
+        android:layout_height="68dp"
+        app:layout_constraintEnd_toStartOf="@+id/guideline9"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView_status3"
+        app:layout_constraintTop_toTopOf="@+id/imageView_status1"
+        app:srcCompat="@drawable/whatsapp_image_2026_12_27_at_17_06_03" />
+
+    <ImageView
+        android:id="@+id/imageView_status3"
+        android:layout_width="72dp"
+        android:layout_height="67dp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView_status4"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView_status2"
+        app:layout_constraintTop_toTopOf="@+id/imageView_status1"
+        app:srcCompat="@drawable/whatsapp_image_2026_12_27_at_17_06_03__1_" />
+
+    <ImageView
+        android:id="@+id/imageView_status2"
+        android:layout_width="71dp"
+        android:layout_height="67dp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView_status3"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView_status1"
+        app:layout_constraintTop_toTopOf="@+id/imageView_status1"
+        app:srcCompat="@drawable/whatsapp_image_2026_12_27_at_17_06_03__2_" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="?android:attr/listDivider"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView_status1" />
+
+    <TextView
+        android:id="@+id/textView_plotSummeryTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Plot Summery"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/divider" />
+
+    <TextView
+        android:id="@+id/textView_plotSummeryContent"
+        android:layout_width="0dp"
+        android:layout_height="51dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:text="A totalitarian Capitol forces teens to fight to the death on live TV—until one defiant girl turns a rigged bloodsport into a spark for revolution"
+        android:textColor="#D6D6D6D6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/guideline1"
+        app:layout_constraintTop_toBottomOf="@+id/textView_plotSummeryTitle" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:layout_constraintEnd_toStartOf="@+id/guideline9"
+        app:layout_constraintStart_toEndOf="@id/sweet_barrier"
+        app:layout_constraintTop_toBottomOf="@+id/imageView_movie_poster"
+        app:srcCompat="@android:drawable/btn_star_big_on" />
+
+    <TextView
+        android:id="@+id/textView6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8.8"
+        app:layout_constraintEnd_toStartOf="@+id/guideline9"
+        app:layout_constraintStart_toStartOf="@+id/imageView10"
+        app:layout_constraintTop_toBottomOf="@+id/imageView10" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="16dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="395dp"
+        app:layout_constraintStart_toEndOf="@id/sweet_barrier" />
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/sweet_barrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="right"
+        app:constraint_referenced_ids="textView_movieName,textView_movieTagline" />
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
